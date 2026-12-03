@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Login | Training Institute ERP</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div style="background-color:#ffffff; position: fixed; top: 0; text-align:center; color:rgb(0, 0, 0); padding:20px;">
+        <h1>Training Institute ERP System</h1>
+        <p>Faculty Portal</p>
+    </div>
+
+
+    <div class="login-container" style="text-align:center; margin-bottom: 100px;">
+
+        <h2>Faculty Sign-In</h2>
+
+
+        <form id="loginForm">
+
+            <label for="facultyId">Faculty ID or Email</label>
+            <input
+                type="text"
+                id="facultyId"
+                placeholder="Enter your Faculty ID or Email"
+                required
+            >
+
+            <label for="password">Password</label>
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter your password"
+                required
+            >
+
+            <button type="submit">Login</button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+    <div style="background:#1e3a8a; color:white; text-align:center;position: fixed; bottom: 0; width: 100%; padding:15px;">
+        <p>Training Institute ERP System</p>
+    </div>
+
+</body>
+</html>
